@@ -1,4 +1,4 @@
-<img src="./assets/winter-forest.jpg" width="100%" alt="Snow falling over a pine forest under a deep blue night sky">
+<img src="./assets/winter-forest-snow.svg" width="100%" alt="Snow falling over a pine forest under a deep blue night sky">
 
 # Haruto Kato
 
